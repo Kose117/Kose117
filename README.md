@@ -10,7 +10,7 @@
   <ul align="center">
     <li>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Nice+to+meet+you%2C+I'm+Jose+%3A%29+%F0%9F%8C%B9&font=JetBrains%20Mono&color=F5F5F5&center=true&size=20&speed=70&pause=3000)](https://git.io/typing-svg)
+[![Typing SVG](assets/typing.svg)](https://git.io/typing-svg)
 
   
   </ul>
@@ -19,9 +19,9 @@
 <!--- snake -->
 <div align="center">
  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" style="visibility:visible;max-width:100%;">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake.svg">
+  <img alt="github contribution grid snake animation" src="assets/snake.svg" style="visibility:visible;max-width:100%;">
 </picture>
 </div>
 
@@ -35,7 +35,7 @@
 
 
 <!--Intro start-->
-- ☁️ I've keen interest about artificial intelligence, and I'm currently diving into the world of AI to broaden my understanding.
+- ☁️ I have a keen interest in artificial intelligence, which I'm now turning into my career.
 
 - 📫 Feel free to reach me out **jmanuelrardilla@gmail.com**
 
@@ -54,8 +54,8 @@
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kose117&theme=onedark" height="150" alt="stats graph" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kose117&theme=onedark" height="150" alt="languages graph" />
+  <img src="assets/stats.svg" height="150" alt="stats graph" />
+  <img src="assets/most-commit-language.svg" height="150" alt="languages graph" />
 </div>
 
 <!--- stats & Trophy (start) -->
@@ -87,7 +87,7 @@
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ai,angular,apollo,aws,bootstrap,c,cpp,css,discord,docker,figma,firebase,flutter,github,graphql,html,java,jenkins,jest,js,kafka,kotlin,kubernetes,maven,matlab,mongodb,mysql,nextjs,nodejs,notion,npm,postgres,postman,prometheus,py,r,react,sklearn,spring,tailwind,tensorflow,ts,vscode&perline=14" />
+    <img src="assets/skills.svg" />
   </a>
 </p>
 
@@ -104,9 +104,9 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/josé-rodriguez-a92339168" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" /></a>
 <a href="https://www.instagram.com/jose_m425/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234981169-2dd1e58f-4b7e-468c-8213-034ba62156c3.png" alt="instagram" height="50" width="50" /></a>
-<img align="left" height="150" src="https://i.imgur.com/8HsUjZa.gif"  />
+<img align="left" height="150" src="assets/side.gif"  />
   
-<img align="right" height="150" src="https://i.imgur.com/8HsUjZa.gif"  />
+<img align="right" height="150" src="assets/side.gif"  />
 </p>
 
 <!--horizontal divider(gradiant)-->
