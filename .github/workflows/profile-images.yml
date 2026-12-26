@@ -1,0 +1,65 @@
+name: Profile images
+
+# Keeps the README images in this repository. When a service is down, the last good image stays.
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/profile-images.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-images
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Contribution snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            new/snake.svg
+            new/snake-dark.svg?palette=github-dark
+
+      - name: Stats cards
+        env:
+          CARDS: https://github-profile-summary-cards.vercel.app/api/cards
+          QUERY: username=${{ github.repository_owner }}&theme=onedark
+        run: |
+          mkdir -p new
+          card() { # name, text a good card contains
+            if curl -fsSL --retry 4 --retry-all-errors --max-time 40 "$CARDS/$1?$QUERY" -o "new/$1.svg" \
+              && grep -q "$2" "new/$1.svg"; then
+              return
+            fi
+            rm -f "new/$1.svg"
+            echo "::warning::$1 is not available; keeping the last good card"
+          }
+          card stats "Total Commits"
+          card most-commit-language "Top Languages by Commit"
+
+      - name: Save what is valid
+        run: |
+          for file in new/*.svg; do
+            if [ -s "$file" ] && python3 -c 'import sys, xml.dom.minidom as x; sys.exit(x.parse(sys.argv[1]).documentElement.tagName != "svg")' "$file"; then
+              cp "$file" assets/
+            else
+              echo "::warning::$file is not a valid image; keeping the last good one"
+            fi
+          done
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update the profile images"
+          git push
