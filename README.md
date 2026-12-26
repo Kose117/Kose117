@@ -35,15 +35,11 @@
 
 
 <!--Intro start-->
-- 🔭 I’m currently working on **AWS, Nextjs and Expressjs**
-
-- 🌱 I’m currently learning **Rust**
-
 - ☁️ I've keen interest about artificial intelligence, and I'm currently diving into the world of AI to broaden my understanding.
 
 - 📫 Feel free to reach me out **jmanuelrardilla@gmail.com**
 
-- 👨‍💻 I'm a systems engineering student at Pontificia Universidad Javeriana.
+- 👨‍💻 I'm an Artificial Intelligence student at Politecnico di Milano.
 
 - 🌎 Languages:
   - Español
@@ -58,8 +54,8 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Kose117&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=onedark&locale=en&hide_border=true&hide=issues,prs,stars" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Kose117&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=10&theme=onedark&hide_border=true" height="150" alt="languages graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kose117&theme=onedark" height="150" alt="stats graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kose117&theme=onedark" height="150" alt="languages graph" />
 </div>
 
 <!--- stats & Trophy (start) -->
